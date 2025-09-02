@@ -1,0 +1,11 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "S2B-PH-K-S_LF__SN")(type "KiCad")(uri "${KIPRJMOD}/Library/S2B-PH-K-S_LF__SN")(options "")(descr ""))
+  (lib (name "AOSS32136C")(type "KiCad")(uri "${KIPRJMOD}/Library/AOSS32136C/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "RC1206FR-0710KL")(type "KiCad")(uri "${KIPRJMOD}/Library/RC1206FR-0710KL/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "OS102011MA1QN1")(type "KiCad")(uri "${KIPRJMOD}/Library/OS102011MA1QN1/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "SML_010MTT86")(type "KiCad")(uri "${KIPRJMOD}/Library/SML_010MTT86/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "PB400EEQR1BLK")(type "KiCad")(uri "${KIPRJMOD}/Library/PB400EEQR1BLK/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "800SP9B6M6RE")(type "KiCad")(uri "${KIPRJMOD}/Library/800SP9B6M6RE/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "SPUJ190900")(type "KiCad")(uri "${KIPRJMOD}/Library/SPUJ190900/KiCADv6/footprints.pretty")(options "")(descr ""))
+)
